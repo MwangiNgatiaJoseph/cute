@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cute Paws Pet Shop</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f9f9f9;
+}
+
+/* NAVBAR */
+
+nav{
+background:#ff8fa3;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+color:white;
+flex-wrap:wrap;
+}
+
+nav h1{
+margin:0;
+font-size:22px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+padding:0;
+margin:0;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+text-decoration:underline;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(to right,#ffd6e0,#ffe9f0);
+}
+
+.hero h2{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#555;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card-content h3{
+margin:5px 0;
+}
+
+.price{
+color:#ff4d6d;
+font-weight:bold;
+font-size:18px;
+}
+
+.card button{
+background:#ff8fa3;
+border:none;
+padding:10px;
+width:100%;
+color:white;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+margin-top:10px;
+}
+
+.card button:hover{
+background:#ff4d6d;
+}
+
+/* FOOTER */
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+nav{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.hero h2{
+font-size:26px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h1>🐾 Cute Paws Shop</h1>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Puppies</a></li>
+<li><a href="#">Kittens</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h2>Adopt Your New Best Friend 🐶🐱</h2>
+
+<p>Find the cutest puppies and kittens ready for a loving home.</p>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products">
+
+<!-- Puppy 1 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a">
+
+<div class="card-content">
+
+<h3>Golden Retriever Puppy</h3>
+
+<p class="price">$450</p>
+
+<p>Friendly and playful puppy perfect for families.</p>
+
+<button>Adopt Me</button>
+
+</div>
+
+</div>
+
+<!-- Puppy 2 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1">
+
+<div class="card-content">
+
+<h3>Husky Puppy</h3>
+
+<p class="price">$520</p>
+
+<p>Energetic and beautiful blue-eyed husky.</p>
+
+<button>Adopt Me</button>
+
+</div>
+
+</div>
+
+<!-- Puppy 3 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e">
+
+<div class="card-content">
+
+<h3>Pomeranian Puppy</h3>
+
+<p class="price">$390</p>
+
+<p>Small fluffy puppy with a loving personality.</p>
+
+<button>Adopt Me</button>
+
+</div>
+
+</div>
+
+<!-- Kitten 1 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131">
+
+<div class="card-content">
+
+<h3>Persian Kitten</h3>
+
+<p class="price">$280</p>
+
+<p>Soft fluffy kitten with calm temperament.</p>
+
+<button>Adopt Me</button>
+
+</div>
+
+</div>
+
+<!-- Kitten 2 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1595433562696-89e1e9cbe34d">
+
+<div class="card-content">
+
+<h3>Siamese Kitten</h3>
+
+<p class="price">$310</p>
+
+<p>Elegant kitten known for its beautiful eyes.</p>
+
+<button>Adopt Me</button>
+
+</div>
+
+</div>
+
+<!-- Kitten 3 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1574158622682-e40e69881006">
+
+<div class="card-content">
+
+<h3>British Shorthair</h3>
+
+<p class="price">$340</p>
+
+<p>Chubby and adorable kitten with soft fur.</p>
+
+<button>Adopt Me</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>🐾 Cute Paws Pet Shop</p>
+
+<p>Email: cutepaws@gmail.com</p>
+
+<p>Phone: +254 700 000 000</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
